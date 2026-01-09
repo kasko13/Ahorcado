@@ -1,0 +1,6 @@
+@AhorcadoAPI_HostAddress = http://localhost:5224
+
+GET {{AhorcadoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

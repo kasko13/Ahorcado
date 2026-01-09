@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ahorcado.API", "Ahorcado.API.csproj", "{1B01888C-5CD5-4208-AB8A-360CF8C09F99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ahorcado.Bot", "..\AhorcadoBot\Ahorcado.Bot.csproj", "{2E8EB00E-470F-440F-8FD9-C65858E5DE97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ahorcado.Domain", "..\Ahorcado.Domain\Ahorcado.Domain.csproj", "{38E94B54-F45D-4998-B86A-DA26ACDB8A82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ahorcado.Application", "..\Ahorcado.Application\Ahorcado.Application.csproj", "{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ahorcado.Infra", "..\Ahorcado.Infra\Ahorcado.Infra.csproj", "{D53B6A50-8FBA-43F7-AC3C-AE643733B7C5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+		init-mongo.js = init-mongo.js
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B01888C-5CD5-4208-AB8A-360CF8C09F99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B01888C-5CD5-4208-AB8A-360CF8C09F99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B01888C-5CD5-4208-AB8A-360CF8C09F99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B01888C-5CD5-4208-AB8A-360CF8C09F99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E8EB00E-470F-440F-8FD9-C65858E5DE97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E8EB00E-470F-440F-8FD9-C65858E5DE97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E8EB00E-470F-440F-8FD9-C65858E5DE97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E8EB00E-470F-440F-8FD9-C65858E5DE97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38E94B54-F45D-4998-B86A-DA26ACDB8A82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38E94B54-F45D-4998-B86A-DA26ACDB8A82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38E94B54-F45D-4998-B86A-DA26ACDB8A82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38E94B54-F45D-4998-B86A-DA26ACDB8A82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D53B6A50-8FBA-43F7-AC3C-AE643733B7C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D53B6A50-8FBA-43F7-AC3C-AE643733B7C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D53B6A50-8FBA-43F7-AC3C-AE643733B7C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D53B6A50-8FBA-43F7-AC3C-AE643733B7C5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95A01CC5-07CA-47EC-A88C-7220395B0F07}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38E94B54-F45D-4998-B86A-DA26ACDB8A82}|..\\Ahorcado.Domain\\Ahorcado.Domain.csproj|c:\\users\\ediazmilian\\source\\repos\\kasko13\\ahorcado\\ahorcado.domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E8EB00E-470F-440F-8FD9-C65858E5DE97}|..\\AhorcadoBot\\Ahorcado.Bot.csproj|c:\\users\\ediazmilian\\source\\repos\\kasko13\\ahorcado\\ahorcadobot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDAA6F5-7F66-42B4-A05F-AB21F4EF1706}|..\\Ahorcado.Application\\Ahorcado.Application.csproj|c:\\users\\ediazmilian\\source\\repos\\kasko13\\ahorcado\\ahorcado.application\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B01888C-5CD5-4208-AB8A-360CF8C09F99}|Ahorcado.API.csproj|c:\\users\\ediazmilian\\source\\repos\\kasko13\\ahorcado\\ahorcadoapi\\controllers\\ahorcadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B01888C-5CD5-4208-AB8A-360CF8C09F99}|Ahorcado.API.csproj|solutionrelative:controllers\\ahorcadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E8EB00E-470F-440F-8FD9-C65858E5DE97}|..\\AhorcadoBot\\Ahorcado.Bot.csproj|c:\\users\\ediazmilian\\source\\repos\\kasko13\\ahorcado\\ahorcadobot\\dtos\\gameresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 572,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\Ahorcado.Domain\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "..\\Ahorcado.Domain\\Entities\\Game.cs",
+              "ToolTip": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\Ahorcado.Domain\\Entities\\Game.cs",
+              "RelativeToolTip": "..\\Ahorcado.Domain\\Entities\\Game.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwDEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:30:20.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\Ahorcado.Application\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "..\\Ahorcado.Application\\Services\\GameService.cs",
+              "ToolTip": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\Ahorcado.Application\\Services\\GameService.cs",
+              "RelativeToolTip": "..\\Ahorcado.Application\\Services\\GameService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:52:20.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AhorcadoController.cs",
+              "DocumentMoniker": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoAPI\\Controllers\\AhorcadoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AhorcadoController.cs",
+              "ToolTip": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoAPI\\Controllers\\AhorcadoController.cs",
+              "RelativeToolTip": "Controllers\\AhorcadoController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAtwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:52:03.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameResponse.cs",
+              "DocumentMoniker": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoBot\\DTOs\\GameResponse.cs",
+              "RelativeDocumentMoniker": "..\\AhorcadoBot\\DTOs\\GameResponse.cs",
+              "ToolTip": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoBot\\DTOs\\GameResponse.cs",
+              "RelativeToolTip": "..\\AhorcadoBot\\DTOs\\GameResponse.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T11:09:11.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoBot\\Program.cs",
+              "RelativeDocumentMoniker": "..\\AhorcadoBot\\Program.cs",
+              "ToolTip": "C:\\Users\\EDiazMilian\\source\\repos\\kasko13\\Ahorcado\\AhorcadoBot\\Program.cs",
+              "RelativeToolTip": "..\\AhorcadoBot\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAWwEAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:55:45.187Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 147,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{797f5b3d-853a-4854-a9f2-c488bac2661b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

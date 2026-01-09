@@ -1,0 +1,64 @@
+[
+  {
+    "ContainingType": "Ahorcado.API.Controllers.AhorcadoController",
+    "Method": "PlayGame",
+    "RelativePath": "Ahorcado/play",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Ahorcado.API.DTOs.PlayGameRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Ahorcado.API.DTOs.GameResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Ahorcado.API.Controllers.AhorcadoController",
+    "Method": "StartGame",
+    "RelativePath": "Ahorcado/start",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Ahorcado.API.DTOs.StartGameRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Ahorcado.API.DTOs.GameResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Ahorcado.API.Controllers.AhorcadoController",
+    "Method": "Test",
+    "RelativePath": "Ahorcado/test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
